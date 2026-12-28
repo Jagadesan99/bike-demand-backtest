@@ -1,0 +1,39 @@
+{
+  "overall": {
+    "days": 366,
+    "mae": {
+      "lag7": 1110.4,
+      "level": 847.8,
+      "prediction": 898.2
+    },
+    "coverage": 0.8934,
+    "mean_width": 3609.1
+  },
+  "workdays": {
+    "days": 250,
+    "mae": {
+      "lag7": 989.3,
+      "level": 759.2,
+      "prediction": 836.3
+    },
+    "coverage": 0.92,
+    "mean_width": 3615.0
+  },
+  "other_days": {
+    "days": 116,
+    "mae": {
+      "lag7": 1371.4,
+      "level": 1038.9,
+      "prediction": 1031.6
+    },
+    "coverage": 0.8362,
+    "mean_width": 3596.3
+  },
+  "worst_days": {
+    "2012-10-29": 6223,
+    "2012-04-22": 5706,
+    "2012-10-30": 3997,
+    "2012-10-07": 3881,
+    "2012-03-17": 3527
+  }
+}
